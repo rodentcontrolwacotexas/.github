@@ -2,7 +2,7 @@
 
 Rodent Control Waco Texas is a rodent-only referral service for homeowners in Waco and across McLennan County. If you are hearing scratching in the attic, finding droppings in the garage or pantry, or noticing gnaw marks and rub marks along walls, we help you work out whether the signs point to rats or mice and what to do next. We connect homeowners with independent local rodent professionals who can inspect the home, set up trapping where appropriate, and focus on exclusion-first proofing: sealing the gaps, vents, roofline openings, and utility penetrations that let rodents get inside. Rodent Control Waco Texas does not perform extermination itself and does not employ the professionals it refers. Inspection, trapping, and proofing work is carried out by the independent local professional you choose to hire. Our role is to make the first step clearer, so you can describe the problem accurately and reach a local professional who focuses on rodent work.
 
-Call (855) 591-1339 · Mon–Sat 7am–7pm · Waco, TX service area (Waco, Woodway, Hewitt, Robinson, Bellmead, China Spring)
+Call (855) 591-1339 · Mon–Sat 7am–7pm · Sun closed · Waco, TX service area (Waco, Woodway, Hewitt, Robinson, Bellmead, China Spring)
 
 ## Links
 
